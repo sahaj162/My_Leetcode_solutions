@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0704-binary-search) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0268-missing-number) |
 | [1200-minimum-absolute-difference](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/1200-minimum-absolute-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Counting
@@ -86,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0162-find-peak-element) |
+| [0268-missing-number](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -103,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -153,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/2333-minimum-sum-of-squared-difference) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sahaj162/My_Leetcode_solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
